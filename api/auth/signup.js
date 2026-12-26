@@ -41,7 +41,7 @@ export default async function handler(req, res) {
       subject: 'Verify your email',
       html: `
   <div style="max-width: 600px; margin: 0 auto; padding: 20px; font-family: Arial, sans-serif; background-color: #f9f9f9; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
-    <h2 style="color: #333; text-align: center;">Welcome to Note Taker Prototype!</h2>
+    <h2 style="color: #333; text-align: center;">Welcome to Jotter!</h2>
     <p style="font-size: 16px; color: #555;">
       Thank you for signing up! Please verify your email address to activate your account.
     </p>
@@ -58,7 +58,7 @@ export default async function handler(req, res) {
     </p>
     <hr style="border: none; border-top: 1px solid #eee; margin: 40px 0;">
     <p style="font-size: 12px; color: #999; text-align: center;">
-      This email was sent by Note Taker Prototype. If you did not sign up, you can ignore this email.
+      This email was sent by Jotter. If you did not sign up, you can ignore this email.
     </p>
   </div>
 `,

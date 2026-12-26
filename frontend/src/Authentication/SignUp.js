@@ -119,7 +119,7 @@ function SignUp() {
         <FaScroll
           className={`auth-logo ${isFormSubmittable ? "active" : ""}`}
         />
-        <h2 className="title">Welcome to ScrollCraft</h2>
+        <h2 className="title">Welcome to Jotter</h2>
         <p className="subtitle">Your observations await.</p>
 
         {error && <div className="alert error-alert">{error}</div>}
