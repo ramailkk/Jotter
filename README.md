@@ -38,4 +38,5 @@ The app is a React frontend with a Node/Express API and a PostgreSQL database. T
 
 1. Create a Postgres database and load `postgres-db.sql`.
 2. Copy `.env.example` to `backend/.env` and fill in the values.
-3. Run `npm install` in `backend/` and `frontend/`, then start them with `node index.js` and `npm start`.
+3. Create `frontend/.env.local` containing `REACT_APP_API_BASE_URL=http://localhost:5000`.
+4. Run `npm install` in `backend/` and `frontend/`, then start them with `node index.js` and `npm start`.

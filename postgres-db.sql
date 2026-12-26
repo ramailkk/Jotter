@@ -1,5 +1,5 @@
 -- =====================================================================
---  Note-Taking-WebApp-10pshine — PostgreSQL / Supabase Database Schema
+--  Jotter — PostgreSQL / Supabase Database Schema
 -- =====================================================================
 --
 -- SUPABASE SETUP INSTRUCTIONS
